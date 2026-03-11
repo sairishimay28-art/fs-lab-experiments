@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8e</title>
+</head>
+<body>
+    <h2>8e lab experiments</h2>
+    <script>
+        let n = Number(prompt("Enter a number"));
+        let temp=n,sum=0;
+        while(temp>0){
+        let r=temp%10;
+    sum += r*r*r;
+    temp = Math.floor(temp/10);
+    }
+    alert(sum==n ? "Amstrong" : "Not Amstrong");
+    </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8f</title>
+</head>
+<body>
+    <h2>8f lab experiments</h2>
+    <script>
+        let amt = Number(prompt("Enter Amount"));
+        let denoms = [100,50,20,10,,2,1];
+        for(let d of denoms) {
+            let c = Math.floor(amt/d);
+            if(c>0) {
+                document.write(c+" - "+d+"'s<br>");
+                amt%=d;
+            
+            }
+        }
+    </script>
+</body>
+</html>
